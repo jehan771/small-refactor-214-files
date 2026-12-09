@@ -1,0 +1,29 @@
+# LOCAL EVAL — small-refactor-214 — iterasi upgrade (proxy pairwise vs incumbent, skor game = 0.5+margin/10)
+# v1 (round-robin 13 kandidat, 78 pasang): C7 "small refactor — started with one typo, ended with 214 files" share 0.708 (12/12)
+# Iterasi 2 (5 penantang vs C7): V2 "small refactor — one typo in, 214 files out" menang 0.6 -> incumbent baru V2.
+#   V3 reviewer-plea kalah 0.3; V4 apology kalah 0.3; V5 "I would do it again" kalah 0.4; V6 "1 very confident agent" kalah 0.4.
+# Iterasi 3 (5 penantang vs V2): W2 "+zero regrets" kalah 0.4; W3 "0 survivors" kalah 0.4; W4 divorce-joke kalah 0.3;
+#   W5 "(trust me)" kalah 0.4; W6 rounding-error kalah 0.4. TIDAK ADA perbaikan (#1).
+# Iterasi 4 (5 penantang vs V2): X2 meta-joke kalah 0.3; X3 "I only changed the name. The name was load-bearing." menang 0.6;
+#   X4 "refactor: rename variable (214 files) — the variable was load-bearing" menang 0.6 vs V2 dan 0.6 vs X3;
+#   X5 "+tests still pass (probably)" kalah 0.4. -> incumbent baru X4.
+# Iterasi 5 (4 penantang vs X4): Y2 "refactor: rename one variable (214 files) — it was load-bearing" menang 0.6 ("one" perkuat gap);
+#   Y3 kalah 0.4; Y4 "turns out" kalah 0.4; Y5 "structural" kalah 0.4. -> incumbent baru Y2.
+# Iterasi 6 (4 penantang vs Y2): Z2 wordier kalah 0.4; Z3 "zero survivors" kalah 0.4;
+#   Z4 "refactor: rename variable (214 files) — the old name had tenure" menang 0.6 (angle segar, tenure);
+#   Z5 "codebase noticed" kalah 0.4. -> incumbent baru Z4.
+# Iterasi 7 (4 penantang vs Z4): A2 "+and a pension" kalah 0.4;
+#   A3 "small refactor: rename one variable (214 files) — the old name had tenure" menang 0.6 (kata "small" eksplisit, kriteria 1/3);
+#   A4 "refused to retire quietly" kalah 0.4; A5 "seniority" kalah 0.4. -> incumbent baru A3.
+# Iterasi 8 (4 penantang vs A3, hipotesis baru): B2 "in every file's will" kalah 0.3; B3 git-history kalah 0.4;
+#   B4 "HR has been notified" kalah 0.4; B5 "214 files attended the farewell" kalah 0.4. TIDAK ADA perbaikan (#1).
+# Iterasi 9 (3 penantang vs A3): C2 "+and 214 references" kalah 0.4;
+#   C3 "refactor: rename one variable (214 files) — the old name had tenure, the new one has imposter syndrome" menang 0.6
+#   (beat kedua nyata: tenure + imposter syndrome, suara agent, 102 karakter);
+#   C4 "one variable renamed, 214 files touched" kalah 0.4. -> incumbent baru C3.
+# Iterasi 10 (4 penantang vs C3): D2 = C3 dengan prefix "small refactor:" (bukan "refactor:") — perbaikan substantif kriteria 1/3,
+#   kata "small" wajib ada karena brief memusatkan "small refactor"; D2 menang 0.6 vs C3. D3 "retired with full honors" kalah 0.4;
+#   D4 "on probation" vs D2 hanya margin-1 noise (varian kata yang sama baiknya) — TIDAK dikejar; D5 "trial period" kalah.
+#   STOP: keluarga line sudah konvergen (iterasi 8 = 0 penantang menang; iterasi 9-10 hanya micro-variant margin-1 = noise judge stokastik).
+# FINAL vs v1 head-to-head: FINAL menang 0.7 (margin 2) atas C7.
+# FINAL: "small refactor: rename one variable (214 files) — the old name had tenure, the new one has imposter syndrome" (108 karakter)
